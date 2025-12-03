@@ -1,0 +1,829 @@
+/* ALL common css start */
+*{
+    margin: 0;
+    padding: 0;
+    outline: 0;
+    box-sizing: border-box;
+}
+body{
+    overflow-x: hidden;
+}
+ul li{
+    list-style-type: none;
+}
+a,a:hover{
+    text-decoration: none;
+}
+h1,h2,h3,h4,h5,h6 p{
+    margin: 0;
+    padding: 0;
+    line-height: 0.8;
+}
+/* ALL common css start */
+
+
+/* header part start */
+.navbar{
+    position: fixed;
+    left: 0;
+    row-gap: 0;
+    width: 100%;
+}
+.nav-link{
+    color: #ddd;
+    font-size: 16px;
+    font-weight: 600;
+    font-family: "Oswald", sans-serif;
+}
+.nav-link:hover{
+    color: #ddd;
+}
+.headericon a{
+    margin: 0 8px;
+    color: #ddd;
+}
+/* header part end */
+
+
+
+/* Banner part start */
+#Bannerimage{
+    padding-top: 340px;
+    padding-bottom: 100px;
+    background: url(../images/banner.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.lifetime{
+    color: #ddd;
+    font-size: 25px;
+    font-weight: 400;
+    font-family: "Oswald" sans-serif;
+}
+.gamingexpariance h1{
+    color: #ddd;
+    font-size: 60px;
+    font-weight: 600;
+    font-family: "Oswald";
+    margin-top: 25px;
+}
+.biolorem{
+    margin-top: 25px;
+    color: #ddd;
+    width: 500px;
+}
+.parentexperiance{
+    margin-top: 100px;
+}
+button{
+    background: #ddd;
+    height: 50px;
+    width: 128px;
+    color: #121212;
+    font-family: "Oswald";
+    font-size: 16px;
+    border: none;
+    margin-top: 60px;
+}
+.socialiconbottom{
+    display: flex;
+    font-size: 35px;
+    color: #ddd;
+    margin-top: 230px;
+}
+.socialiconbottom p{
+    margin: 0 5px;
+}
+/* Banner part end   */
+
+
+
+/* Hancokbio part start */
+#Hancokbio{
+    background: #121212;
+    padding: 100px;
+    padding-bottom: 100px;
+}
+.hancok{
+    color: #ddd;
+    font-size: 50px;
+    font-weight: 600;
+    font-family: "Oswald" sans-serif;
+    width: 700px;
+}
+.gamingimage{
+    margin-top: 50px;
+    display: flex;
+    margin-bottom: 100px;
+}
+.gamingimage h2{
+    color: #ddd;
+    font-size: 30px;
+    font-family: "Oswald";
+    padding-bottom: 20px;
+    margin-top: 5px;
+    margin-left: 20px;
+}
+.gamingimage ul li{
+    color: #ddd;
+    font-family: "Oswald";
+    margin-top: 10px;
+    font-size: 20px;
+    margin-left: 20px;
+}
+.gamingimage i{
+    color: red;
+}
+.gamingimage p{
+    margin-top: 15px;
+    color: #ddd;
+    font-size: 16px;
+    font-weight: 400;
+    font-family: "Oswald";
+    margin-left: 20px;
+}
+.gamingimage button{
+    margin-left: 20px;
+    margin-top: 36px;
+}
+.counteritem{
+    background: #212121;
+    padding: 26px 60px;
+    text-align: center;
+    color: #fff;
+    border-top-right-radius: 50px;
+    border-bottom-left-radius: 50px;
+    width: 250px;
+}
+.counteritem h3{
+    font-size: 50px;
+    font-weight: 600;
+    color: #fff;
+    font-family: "Oswald", sans-serif;
+    display: flex;
+}
+.counteritem i{
+    color: red;
+    font-size: 12px;
+    margin-top: 33px;
+}
+.counteritem p{
+    font-size: 18px;
+    font-weight: 400;
+    font-family: "Oswald";
+    margin-top: 5px;
+}
+.col-lg-12{
+    display: flex;
+}
+/* Hancokbio part end   */
+
+
+
+/* POPULAR GAMES AROUND THE part start */
+#POPULARGAMESAROUNDTHE{
+    background: #191919;
+    padding: 100px;
+    padding-bottom: 100px;
+}
+.parentimagepopular{
+    display: flex;
+}
+.Gamerworld{
+    color: #ddd;
+    margin-left: 800px;
+}
+.Gamerworld H4{
+    color: #ddd;
+    margin-top: 15px;
+    margin-left: 330px;
+}
+.clippath{
+    background: red;
+    margin-top: 100px;
+    height: 390px;
+    width: 700px;
+    clip-path: polygon(25% 0%, 100% 0%, 75% 100%, 0% 100%);
+    position: relative;
+}
+.imagebatle{
+    margin-top: -84px;
+    padding: 10px 10px;
+    position: absolute;
+    margin-left: 40px;
+}
+.imagetwo{
+    margin-top: 100px;
+}
+.lefticon a{
+    height: 30px;
+    width: 30px;
+    font-size: 16px;
+    margin: 0 6px;
+    display: inline-block;
+    color: #ddd;
+    border: 3px solid #ddd;
+    border-radius: 50px;
+    font-weight: bold;
+    transition: .4s;
+}
+.lefticon a:hover{
+    background: #ddd;
+    color: #191919;
+}
+.lefticon{
+    margin-top: 430px;
+}
+/* POPULAR GAMES AROUND THE part end   */
+
+
+
+/* live streaming part start */
+#LIVESTREAMIN{
+    background: #121212;
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+.livestreamingimage{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+.livestreamingimage i{
+    position: absolute;
+    margin-left: -250px;
+    margin-top: 120px;
+    color: #ddd;
+    font-size: 60px;
+    transition: .4s;
+}
+.h1one{
+    color: #ddd;
+    font-size: 38px;
+    font-weight: 600;
+    width: 600px;
+}
+.h1one h1{
+    padding: 10px 0;
+}
+.liveimageandicon h4{
+    position: absolute;
+    font-size: 25px;
+    color: #ddd;
+    margin-top: -60px;
+    margin-left: 10px;
+    font-family: "Oswald" sans-serif;
+}
+.liveimageandicon h5{
+    position: absolute;
+    font-size: 16px;
+    color: #ddd;
+    margin-top: -35px;
+    margin-left: 10px;
+    font-family: "Oswald" sans-serif;
+    font-weight: 300;
+}
+.PREVIOUSMATCHES{
+    color: #ddd;
+    margin-left: 510px;
+    margin-top: 20px;
+}
+.PREVIOUSMATCHES h2{
+    color: #ddd;
+    font-family: "Oswald" sans-serif;
+    font-weight: 300px;
+    margin-top: 160px;
+}
+.scoreboard{
+    margin-top: -100px;
+    margin-left: -70px;
+}
+.scoreboartop{
+    display: flex;
+    margin-top: -100px;
+}
+.scoreboartop h1{
+    margin-top: 140px;
+    margin-left: 130px;
+    font-size: 60px;
+    color: #ddd;
+    font-weight: 300;
+}
+.timetwo h1{
+    margin-top: 55px;
+}
+.scoreboartop{
+    margin-top: 100px;
+    margin-left: -30px;
+    color: #ddd;
+    font-size: 40px;
+    font-weight: 500;
+    font-family: "Barlow Condensed";
+}
+.teamdelta{
+    background-color: #212121;
+    height: 150px;
+    width: 426px;
+    margin-top: 100px;
+    margin-left: 150px;
+    clip-path: polygon(0 0, 100% 0%, 87% 100%, 0% 100%);
+}
+.teamdelta h2{
+    margin-left: 200px;
+    margin-top: 30px;
+}
+.teamalpha{
+    background-color: #212121;
+    height: 150px;
+    width: 426px;
+    margin-top: 100px;
+    margin-left: 150px;
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 20% 100%);
+}
+.teamalpha h2{
+    color: #ddd;
+    font-weight: 600;
+    margin-top: -60px;
+    margin-left: 80px;
+}
+.teamdevils{
+    background-color: #212121;
+    height: 150px;
+    width: 426px;
+    margin-top: 30px;
+    margin-left: 150px;
+    clip-path: polygon(0 0, 100% 0%, 87% 100%, 0% 100%);
+}
+.teamdevils h2{
+    margin-left: 200px;
+    margin-top: 60px;
+}
+.teamninja{
+    background-color: #212121;
+    height: 150px;
+    width: 426px;
+    margin-top: 30px;
+    margin-left: 150px;
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 20% 100%);
+}
+.teamninja h2{
+    color: #ddd;
+    font-weight: 600;
+    margin-top: 60px;
+    margin-left: 80px;
+}
+.img{
+    height: 10px;
+    width: 10px;
+    margin-top: 25px;
+    margin-left: 5px;
+}
+.imgtwo{
+    margin-top: 25px;
+    margin-left: 325px;
+}
+/* live straming part end   */
+
+
+
+/* TOP GAME part start */
+#topgrame{
+    background: #191919;
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+.gamebio{
+    color: #ddd;
+    margin-top: 20px;
+    margin-left: 1000px;
+    font-size: 38px;
+    width: 500px;
+}
+.gamebio h3{
+    margin-top: 8px;
+    margin-left: -110px;
+}
+.gamebio h4{
+    margin-top: 8px;
+    margin-left: 235px;
+}
+.gameimage{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+}
+.gameimage h6{
+    color: #ddd;
+    font-family: Barlow Condensed;
+    font-size: 22px;
+    font-weight: 600;
+}
+.gameimage p{
+    color: #ddd;
+    font-family: Oswald;
+    font-size: 16px;
+    font-weight: 400;
+    color: #666666;
+}
+.all{
+    display: flex;
+    align-items: center;
+}
+.all p{
+    color: #ddd;
+    font-weight: 600;
+    margin-top: 15px;
+    margin-left: 10px;
+    font-size: 16px;
+}
+.purcent{
+    padding: 2px 5px;
+    background: #FF4655;
+    color: #ddd;
+    font-weight: 400;
+}
+
+.HancokGamesCatalog h5{
+    color: #ddd;
+    font-family: "Oswald";
+    font-size: 20px;
+    margin-top: 50px;
+}
+.bgHancok{
+    margin-top: 30px;
+    background: #212121;
+    padding-top: 10px;
+    padding-bottom: 60px;
+}
+.bghancokbio h4{
+    color: #ddd;
+    font-size: 16px;
+    font-weight: 600;
+    color: #FF4655;
+    padding: 5px 0;
+    margin-left: 20px;
+}
+.bghancokbio h1{
+    color: #ddd;
+    font-size: 42px;
+    width: 800px;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+.bghancokbio p{
+    color: #666666;
+    margin-top: 20px;
+    margin-left: 20px;
+    width: 700px;
+}
+.bghancokbio button{
+    background: #000000;
+    border: none;
+    color: #ffffff;
+    margin-top: 20px;
+    margin-left: 20px;
+    font-weight: 600;
+}
+.bgHancok{
+    display: flex;
+}
+.bghancokimage{
+    margin-top: 45px;
+}
+/* TOP GAME part end   */
+
+
+
+/* gamming accesorise part start */
+#gammingaccesories{
+    background: #121212;
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+.provideus h1{
+    color: #ffffff;
+    font-size: 38px;
+    font-weight: 600;
+    margin-top: 54px;
+    font-family: "Oswald" sans-serif;
+    width: 600px;
+    line-height: 60px;
+    
+}
+.product{
+    margin-left: -30px;
+    margin-top: 70px;
+}
+/* gamming accesorise part end */
+
+
+
+/* MEET OUR PROFESSIONAL ELITE TEAM PART START */
+#meet_our_team{
+    background: #191919;
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+.MEET h3{
+    margin-left: 900px;
+    margin-top: 20px;
+    width: 500px;
+    color: #ddd;
+}
+.MEET h4{
+    margin-left: 1255px;
+    margin-top: 20px;
+    width: 500px;
+    color: #ddd;
+}
+.imagepar{
+    display: flex;
+    margin-top: 25px;
+    position: relative;
+}
+.imagepar .two{
+    margin: 0 25px;
+}
+.paladins{
+    background: rgba(151, 6, 6, 0.075);
+    padding-top: 30px;
+    padding-bottom: 35px;
+    position: absolute;
+    margin-top: -165px;
+    width: 650px;
+}
+.paladins h4{
+    color: #ddd;
+    font-size: 25px;
+    margin-left: 25px;
+}
+.p{
+    width: 500px;
+    margin-left: 25px;
+    color: #ddd;
+    font-family: Barlow Condensed;
+}
+.bgred{
+    display: flex;
+}
+.textkhowmore{
+    padding: 10px 10px;
+    background: rgb(250, 58, 58);
+    width: 110px;
+    height: 40px;
+    margin-left: 25px;
+    transition: .8s;
+}
+.textkhowmore:hover{
+    padding: 10px 10px;
+    background: rgb(255, 255, 255);
+    width: 110px;
+    margin-left: 25px;
+    cursor: pointer;
+}
+.textkhowmore h5{
+    color: #ddd;
+    font-family: "Oswald";
+    transition: .8s;
+}
+.textkhowmore h5:hover{
+    color: #fc5353;
+}
+.icon{
+    color: #fc5353;
+    margin-left: 250px;
+    font-size: 50px;
+    display: flex;
+    
+}
+.icon i{
+    transition: .5s;
+    font-size: 40px;
+}
+.icon i:hover{
+    color: #ddd;
+}
+.valorant{
+    background: rgba(100, 100, 100, 0.075);
+    padding-top: 35px;
+    padding-bottom: 35px;
+    position: absolute;
+    margin-top: -95px;
+    width: 650px;
+}
+.valorant h4{
+    margin-left: 25px;
+    color: #ddd;
+    font-family: Barlow Condensed;
+    font-size: 30px;
+}
+/* MEET OUR PROFESSIONAL ELITE TEAM PART END   */
+
+
+
+/* FREQUENTLY ASKED QUESTION part start */
+#questionpart{
+    padding-top: 100px;
+    padding-bottom: 100px;
+    background: #212121;
+}
+.refarence{
+    display: flex;
+}
+.title{
+    color: #ddd;
+    width: 900px;
+}
+.title h1{
+    line-height: 60px;
+    font-size: 50px;
+    position: relative;
+}
+.title h1::after{
+    content: "";
+    background-color: #fc5353;
+    height: 4px;
+    width: 90px;
+    display: block;
+    position: absolute;
+    top: 90%;
+    left: 60%;
+}
+.download{
+    display: flex;
+}
+.downloaded{
+    display: flex;
+    margin-left: 150px;
+}
+.onen{
+    background: #fc5353;
+    height: 60px;
+    width: 60px;
+    margin-top: 100px;
+    text-align: center;
+}
+.onen h1{
+    margin-top: 12px;
+    color: #ddd;
+    font-weight: 600;
+}
+.twon{
+    color: #ddd;
+}
+.twon h4{
+    font-size: 22px;
+    margin-top: 100px;
+    margin-left: 60px;
+    transition: .5s;
+}
+.twon p{
+    font-size: 16px;
+    margin-left: 60px;
+    margin-top: 10px;
+    width: 400px;
+    color: #666666;
+}
+/* FREQUENTLY ASKED QUESTION part end   */
+
+/* Galary part start */
+#glarypart{
+    padding-top: 160px;
+    padding-bottom: 60px;
+    background: #191919;
+}
+.imageandmenu{
+    display: flex;
+}
+.menu{
+    display: flex;
+}
+.logo p{
+    margin-top: 20px;
+    width: 500px;
+    color: #666666;
+}
+.iconforbuttom{
+    margin-top: 80px;
+}
+.iconforbuttom i{
+    color: #fc5353;
+    font-size: 40px;
+}
+.links h1{
+    color : #ddd;
+    font-size: 22px;
+    margin-top: 20px;
+    margin-left: 80px;
+
+}
+.links h2{
+    color : #fc5353;
+    font-size: 15px;
+    margin-top: 20px;
+    margin-left: 80px;
+
+}
+.links h3{
+    color : #666666;
+    font-size: 15px;
+    margin-top: 45px;
+    margin-left: 80px;
+
+}
+.team h1{
+    color : #ddd;
+    font-size: 22px;
+    margin-top: 20px;
+    margin-left: 80px;
+
+}
+.team h2{
+    color : #fc5353;
+    font-size: 15px;
+    margin-top: 20px;
+    margin-left: 80px;
+
+}
+.team h3{
+    color : #666666;
+    font-size: 15px;
+    margin-top: 45px;
+    margin-left: 80px;
+
+}
+.galaryalbum h1{
+    color : #ddd;
+    font-size: 22px;
+    margin-top: 20px;
+    margin-left: 80px;
+}
+.allimagesix{
+    margin-left: 80px;
+    margin-top: 20px;
+}
+/* Galary part end   */
+
+#gmail{
+    padding-top: 30px;
+    padding-bottom: 20px;
+    background: #000000;
+}
+.gmailhare h4{
+    color: #ddd;
+    margin-left: 550px;
+    font-size: 16px;
+    position: relative;
+}
+.gmailhare h5{
+    color: #fc5353;
+    margin-left: 765px;
+    font-size: 16px;
+    position: absolute;
+    margin-top: -13px;
+}
+
+
+/* subscribe part start */
+.subscribe{
+    position: absolute;
+    background: #FF4655;
+    height: 165px;
+    width: 1200px;
+    margin-top: -560px;
+    display: flex;
+    align-items: center;
+}
+.subscribebio{
+    margin-left: 25px;
+    width: 700px;
+}
+.subscribebio h6{
+    color: #ddd;
+    font-size: 36px;
+
+}
+.address{
+    background: #ddd;
+    padding: 5px 0;
+    width: 200px;
+    position: relative;
+    border-radius: 50px;
+}
+.address a{
+    margin-left: 20px;
+    color: #000000;
+}
+button{
+    margin-left: 80px;
+    position: absolute;
+    height: 38px;
+    margin-top: -8px;
+    border-radius: 50px;
+    background: #000000;
+    color: #ddd;
+}
+/* subscribe part end   */
